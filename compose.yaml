@@ -1,0 +1,30 @@
+name: voip-signal-lab
+services:
+  app:
+    build: .
+    image: voip-signal-lab:${RELEASE_TAG:-local}
+    env_file: .env
+    environment:
+      APP_ENV: production
+      DATA_DIR: /var/lib/service
+      PORT: "8114"
+    ports:
+      - "127.0.0.1:8114:8114"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    volumes:
+      - database:/var/lib/service
+    stop_grace_period: 35s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  database:

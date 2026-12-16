@@ -1,0 +1,33 @@
+name: Verify application
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Browser acceptance
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          python scripts/browser_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dashboard-screenshots
+          path: dashboard-*.png
+          if-no-files-found: ignore
+      - name: Build and check the private service
+        run: |
+          sh deploy/init.sh
+          sh deploy/release.sh ci
+          curl -fsS http://127.0.0.1:8114/healthz
+      - if: always()
+        run: docker compose down -v

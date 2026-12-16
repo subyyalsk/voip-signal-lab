@@ -1,0 +1,11 @@
+call_id,trunk,duration,billsec,disposition
+leg-1,East,80,70,ANSWERED
+leg-2,West,39,28,ANSWERED
+leg-3,West,3,0,BUSY
+leg-4,West,5,0,FAILED
+leg-5,East,17,0,NO ANSWER
+leg-6,East,92,83,ANSWERED
+leg-7,East,160,143,ANSWERED
+leg-8,West,191,172,ANSWERED
+leg-9,West,114,99,ANSWERED
+leg-10,East,45,28,ANSWERED

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SignalLab · Voice quality</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/main.js"></script>
+</head>
+<body class="signal">
+<header><nav><div class="logo"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>SignalLab</div>
+<div class="row"><span id="environment"></span><button id="lock" hidden>Lock</button></div></nav></header>
+<main>
+  <div id="message" role="status" aria-live="polite"></div>
+  <form class="panel" id="login" hidden>
+    <h1>Operator access</h1>
+    <label>Access token<input type="password" id="pass" autocomplete="current-password" required></label>
+    <button>Continue</button>
+  </form>
+  <div id="desk" hidden>
+    <div class="spread"><div><h1>Voice quality analysis</h1><p>Inspect call legs, SIP setup and RTP transport quality from metadata exports.</p></div>
+<button id="example" data-demo>Analyze sample RTP</button></div>
+<div id="metrics"></div>
+<div class="grid">
+  <div class="stack">
+    <section class="panel stack"><h2>Analyze an export</h2>
+      <form id="upload">
+        <label>Data format<select id="kind"><option value="rtp">RTP packet headers</option><option value="sip">SIP setup timeline</option><option value="cdr">Call detail records</option></select></label>
+        <div id="header" class="inset"></div>
+        <label>Report title<input id="title" required maxlength="60" placeholder="Morning voice check"></label>
+        <label>CSV file<input id="file" type="file" accept=".csv,text/csv" required></label>
+        <small>Up to 3 MB and 50,000 rows. Remove caller details and use aliases before upload.</small>
+        <button>Analyze CSV</button>
+      </form>
+      <button id="template" class="minor">Download example CSV</button>
+    </section>
+    <section class="panel stack"><h2>Saved reports</h2><div id="reports"></div></section>
+  </div>
+  <section id="detail" class="panel stack"></section>
+</div>
+
+  </div>
+  <noscript>Enable JavaScript to use the console.</noscript>
+</main>
+</body></html>

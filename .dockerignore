@@ -1,0 +1,16 @@
+*
+!public/
+!public/**
+!scripts/
+!scripts/**
+!*.py
+!*.ts
+!*.mjs
+!*.json
+!requirements.txt
+!examples/
+!examples/**
+**/__pycache__
+.env*
+data
+snapshots

@@ -1,0 +1,6 @@
+[
+ [0,1,"low variation"],[0.1,4,"low variation"],[0.4,6,"low variation"],[0.5,11,"low variation"],
+ [2.1,2,"loss dominant"],[3.5,5,"loss dominant"],[8,7,"loss dominant"],[15,9,"loss dominant"],
+ [0,28,"jitter dominant"],[0.1,42,"jitter dominant"],[0.3,65,"jitter dominant"],[1,85,"jitter dominant"],
+ [3,30,"mixed"],[5,45,"mixed"],[10,60,"mixed"],[15,95,"mixed"]
+]

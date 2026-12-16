@@ -1,0 +1,13 @@
+call_id,ms,source,target,message
+demo-10,0,Phone A,PBX,INVITE
+demo-10,14,PBX,Phone A,100 Trying
+demo-10,285,PBX,Phone A,180 Ringing
+demo-10,890,PBX,Phone A,200 OK
+demo-10,915,Phone A,PBX,ACK
+demo-10,18000,Phone A,PBX,BYE
+demo-11,0,Phone B,PBX,INVITE
+demo-11,10,PBX,Phone B,100 Trying
+demo-11,365,PBX,Phone B,486 Busy Here
+demo-11,380,Phone B,PBX,ACK
+demo-12,0,Phone C,PBX,INVITE
+demo-12,22,PBX,Phone C,100 Trying

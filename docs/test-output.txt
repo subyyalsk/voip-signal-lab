@@ -1,0 +1,20 @@
+test_asterisk (test_voice.Metrics.test_asterisk) ... ok
+test_cdr (test_voice.Metrics.test_cdr) ... ok
+test_cdr_collision (test_voice.Metrics.test_cdr_collision) ... ok
+test_inconsistent_duration (test_voice.Metrics.test_inconsistent_duration) ... ok
+test_invalid_import (test_voice.Metrics.test_invalid_import) ... ok
+test_jitter (test_voice.Metrics.test_jitter) ... ok
+test_knn (test_voice.Metrics.test_knn) ... ok
+test_large_jump (test_voice.Metrics.test_large_jump) ... ok
+test_order_duplicate (test_voice.Metrics.test_order_duplicate) ... ok
+test_report_lifecycle (test_voice.Metrics.test_report_lifecycle) ... ok
+test_rtp_known (test_voice.Metrics.test_rtp_known) ... ok
+test_sip (test_voice.Metrics.test_sip) ... ok
+test_sip_bad_time (test_voice.Metrics.test_sip_bad_time) ... ok
+test_wrap (test_voice.Metrics.test_wrap) ... ok
+test_zero_answers (test_voice.Metrics.test_zero_answers) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.082s
+
+OK
